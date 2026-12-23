@@ -8,6 +8,15 @@
 
 A night shift in the returns department, 1983. You inspect parcels, recordings and photographs, then sign the report. This test build contains the first three cases, 004 to 006, in English and Polish.
 
+## Screenshots
+
+![An empty chair under a lamp at Station 18](screenshots/station-18.png)
+
+| | |
+|---|---|
+| ![The shadow of a mug above an empty sorter](screenshots/shadow-mug.png) | ![The inspection bench with parcels](screenshots/bench.png) |
+| ![The freight lift](screenshots/freight-lift.png) | ![A work order](screenshots/work-order.png) |
+
 ## How to start
 
 1. Download the ZIP and extract all of it.
