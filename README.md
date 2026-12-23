@@ -1,8 +1,10 @@
 # OFF-SPEC: playtest 1.25
 
-![OFF-SPEC](title.png)
+![An empty chair under a lamp at Station 18](screenshots/station-18.png)
 
-**[Download for Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/raw/main/OFF-SPEC-1.25-playtest.zip)**
+**Then Station 18 confirms a delivery. Nobody works at Station 18.**
+
+**[Download for Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/releases/download/v1.25/OFF-SPEC-1.25-playtest.zip)**
 
 [Polska wersja poniżej](#polski)
 
@@ -10,7 +12,7 @@ A night shift in the returns department, 1983. You inspect parcels, recordings a
 
 ## Screenshots
 
-![An empty chair under a lamp at Station 18](screenshots/station-18.png)
+![The OFF-SPEC title screen](title.png)
 
 | | |
 |---|---|
@@ -45,7 +47,7 @@ Progress is saved at the **start of each case**. If you quit in the middle of a 
 
 ## What to send back
 
-Send these to the person who invited you:
+Send a message to [u/Spiritual-Raise-5641](https://www.reddit.com/user/Spiritual-Raise-5641) on Reddit. These help most:
 
 1. The file `playtest.log`. Press **Win + R**, paste `%APPDATA%\OFF-SPEC` and press Enter to find it.
 2. Where you got stuck, and what you expected to happen next.
@@ -55,13 +57,19 @@ The log is a short text file with opening and closing times and refused reports.
 
 Please do not post solutions publicly. Other testers may read them.
 
+## How it is made
+
+OFF-SPEC is made with the help of AI tools. The character model was generated with Tripo. Codex and Claude helped me write and test the code, draft and translate the in-game text, and suggested ideas for cases. I decide what the story is, which puzzles stay and what goes into the game. The sounds are not recordings: the game's own code creates them. Some textures were also made with AI.
+
 ---
 
 ## Polski
 
+**Potem Stanowisko 18 potwierdza dostawę. Na Stanowisku 18 nikt nie pracuje.**
+
 Nocna zmiana w dziale reklamacji, rok 1983. Sprawdzasz paczki, nagrania i zdjęcia, a potem podpisujesz raport. Ta wersja testowa zawiera trzy pierwsze sprawy, od 004 do 006, po polsku i po angielsku.
 
-**[Pobierz na Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/raw/main/OFF-SPEC-1.25-playtest.zip)**
+**[Pobierz na Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/releases/download/v1.25/OFF-SPEC-1.25-playtest.zip)**
 
 ### Jak uruchomić
 
@@ -91,7 +99,7 @@ Postęp zapisuje się na **początku każdej sprawy**. Jeśli wyjdziesz w trakci
 
 ### Co odesłać
 
-Wyślij osobie, która cię zaprosiła:
+Napisz na Reddicie do [u/Spiritual-Raise-5641](https://www.reddit.com/user/Spiritual-Raise-5641). Najbardziej pomogą:
 
 1. Plik `playtest.log`. Naciśnij **Win + R**, wklej `%APPDATA%\OFF-SPEC` i naciśnij Enter, żeby go znaleźć.
 2. Gdzie utknąłeś i co twoim zdaniem miało wydarzyć się dalej.
@@ -100,6 +108,10 @@ Wyślij osobie, która cię zaprosiła:
 To krótki plik tekstowy z czasami otwarcia i zamknięcia spraw oraz odrzuconymi raportami. **Gra sama niczego nie wysyła.**
 
 Nie publikuj rozwiązań. Mogą je przeczytać inni testerzy.
+
+### Jak powstaje gra
+
+OFF-SPEC powstaje z pomocą narzędzi AI. Model postaci wygenerował Tripo. Codex i Claude pomagają mi pisać i testować kod oraz pisać i tłumaczyć teksty w grze, podsuwały też pomysły na sprawy. O fabule, wyborze zagadek i o tym, co trafia do gry, decyduję ja. Dźwięki nie są nagraniami: tworzy je kod gry. Część tekstur też powstała z pomocą AI.
 
 ---
 
