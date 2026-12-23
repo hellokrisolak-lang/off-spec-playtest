@@ -1,0 +1,98 @@
+# OFF-SPEC: playtest 1.25
+
+![OFF-SPEC](title.png)
+
+**[Download for Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/raw/main/OFF-SPEC-1.25-playtest.zip)**
+
+[Polska wersja poniżej](#polski)
+
+A night shift in the returns department, 1983. You inspect parcels, recordings and photographs, then sign the report. This test build contains the first three cases, 004 to 006, in English and Polish.
+
+## How to start
+
+1. Download the ZIP and extract all of it.
+2. Run `OFF-SPEC-playtest.exe`. Nothing is installed.
+3. Windows may warn about an unknown publisher, because this test build is not signed. Choose **More info**, then **Run anyway**.
+
+You need 64-bit Windows 10 or 11 and a graphics card with Vulkan or Direct3D 12 support. Stereo headphones are recommended.
+
+## Keys
+
+| Key | Action |
+|---|---|
+| H | In-game manual |
+| F2 | English / Polish |
+| F10 | Back to the title |
+| F11 | Full screen |
+| M | Sound on / off |
+
+Progress is saved at the **start of each case**. If you quit in the middle of a case, you begin that case again.
+
+## How to test
+
+- Play the way you normally would. There is no time limit and no wrong way to do it.
+- If you can, say out loud or write down what you think is going on.
+- If you get stuck, note where, and what you tried.
+
+## What to send back
+
+Send these to the person who invited you:
+
+1. The file `playtest.log`. Press **Win + R**, paste `%APPDATA%\OFF-SPEC` and press Enter to find it.
+2. Where you got stuck, and what you expected to happen next.
+3. Anything that looked broken, with a screenshot if possible.
+
+The log is a short text file with opening and closing times and refused reports. **The game sends nothing by itself.**
+
+Please do not post solutions publicly. Other testers may read them.
+
+---
+
+## Polski
+
+Nocna zmiana w dziale reklamacji, rok 1983. Sprawdzasz paczki, nagrania i zdjęcia, a potem podpisujesz raport. Ta wersja testowa zawiera trzy pierwsze sprawy, od 004 do 006, po polsku i po angielsku.
+
+**[Pobierz na Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/raw/main/OFF-SPEC-1.25-playtest.zip)**
+
+### Jak uruchomić
+
+1. Pobierz ZIP i rozpakuj go w całości.
+2. Uruchom `OFF-SPEC-playtest.exe`. Niczego nie trzeba instalować.
+3. Windows może ostrzec o nieznanym wydawcy, bo ta wersja nie jest podpisana. Wybierz **Więcej informacji**, a potem **Uruchom mimo to**.
+
+Potrzebujesz 64-bitowego Windows 10 lub 11 i karty graficznej z obsługą Vulkan lub Direct3D 12. Polecamy słuchawki stereo.
+
+### Klawisze
+
+| Klawisz | Działanie |
+|---|---|
+| H | Instrukcja w grze |
+| F2 | Polski / angielski (gra startuje po angielsku) |
+| F10 | Powrót do ekranu startowego |
+| F11 | Pełny ekran |
+| M | Dźwięk |
+
+Postęp zapisuje się na **początku każdej sprawy**. Jeśli wyjdziesz w trakcie, zaczniesz tę sprawę od nowa.
+
+### Jak testować
+
+- Graj tak jak zwykle. Nie ma limitu czasu ani złego sposobu.
+- Jeśli możesz, mów na głos albo zapisuj, co twoim zdaniem się dzieje.
+- Jeśli utkniesz, zanotuj gdzie i czego próbujesz.
+
+### Co odesłać
+
+Wyślij osobie, która cię zaprosiła:
+
+1. Plik `playtest.log`. Naciśnij **Win + R**, wklej `%APPDATA%\OFF-SPEC` i naciśnij Enter, żeby go znaleźć.
+2. Gdzie utknąłeś i co twoim zdaniem miało wydarzyć się dalej.
+3. Wszystko, co wyglądało na zepsute, najlepiej ze zrzutem ekranu.
+
+To krótki plik tekstowy z czasami otwarcia i zamknięcia spraw oraz odrzuconymi raportami. **Gra sama niczego nie wysyła.**
+
+Nie publikuj rozwiązań. Mogą je przeczytać inni testerzy.
+
+---
+
+SHA-256 of the ZIP / suma kontrolna ZIP-a:
+`42048213909fc3dc87ea7ee9dda5bf7021ec700e8dcb3e2c2a418840ebe6fe66`
