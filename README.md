@@ -47,9 +47,11 @@ Progress is saved at the **start of each case**. If you quit in the middle of a 
 
 ## What to send back
 
-Send a message to [u/Spiritual-Raise-5641](https://www.reddit.com/user/Spiritual-Raise-5641) on Reddit. These help most:
+**First, [fill in the survey](https://docs.google.com/forms/d/e/1FAIpQLSd0POg3sgibiq07g3CuRwr-ynzSxotGSwOCFBCuKtCJDqN0ng/viewform).** It takes about 5 minutes.
 
-1. The file `playtest.log`. Press **Win + R**, paste `%APPDATA%\OFF-SPEC` and press Enter to find it.
+You can also send a message to [u/Spiritual-Raise-5641](https://www.reddit.com/user/Spiritual-Raise-5641) on Reddit. These help most:
+
+1. The file `playtest.log`. Press **Win + R**, paste `%APPDATA%\OFF-SPEC` and press Enter to find it. If you cannot attach it, open it and paste the text.
 2. Where you got stuck, and what you expected to happen next.
 3. Anything that looked broken, with a screenshot if possible.
 
@@ -99,9 +101,11 @@ Postęp zapisuje się na **początku każdej sprawy**. Jeśli wyjdziesz w trakci
 
 ### Co odesłać
 
-Napisz na Reddicie do [u/Spiritual-Raise-5641](https://www.reddit.com/user/Spiritual-Raise-5641). Najbardziej pomogą:
+**Najpierw [wypełnij ankietę](https://docs.google.com/forms/d/e/1FAIpQLSd0POg3sgibiq07g3CuRwr-ynzSxotGSwOCFBCuKtCJDqN0ng/viewform).** Zajmuje około 5 minut. Pytania są po angielsku.
 
-1. Plik `playtest.log`. Naciśnij **Win + R**, wklej `%APPDATA%\OFF-SPEC` i naciśnij Enter, żeby go znaleźć.
+Możesz też napisać na Reddicie do [u/Spiritual-Raise-5641](https://www.reddit.com/user/Spiritual-Raise-5641). Najbardziej pomogą:
+
+1. Plik `playtest.log`. Naciśnij **Win + R**, wklej `%APPDATA%\OFF-SPEC` i naciśnij Enter, żeby go znaleźć. Jeśli nie da się go załączyć, otwórz go i wklej treść.
 2. Gdzie utknąłeś i co twoim zdaniem miało wydarzyć się dalej.
 3. Wszystko, co wyglądało na zepsute, najlepiej ze zrzutem ekranu.
 
