@@ -1,15 +1,27 @@
-# OFF-SPEC: playtest 1.25
+# OFF-SPEC: playtest 1.26
 
 ![An empty chair under a lamp at Station 18](screenshots/station-18.png)
 
 **Then Station 18 confirms a delivery. Nobody works at Station 18.**
 
-**[Download for Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/releases/download/v1.25/OFF-SPEC-1.25-playtest.zip)**
+**[Download for Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/raw/v1.26/OFF-SPEC-1.26-playtest.zip)**
 
 [Polska wersja poniżej](#polski)
 
 A night shift in the returns department, 1983. You inspect parcels, recordings and photographs, then sign the report. This test build contains the first three cases, 004 to 006, in English and Polish.
 
+## What's new in 1.26
+
+The first outside tester got stuck in the opening calibration, so this update makes it clearer.
+
+- The bench now shows the calibration once before you do it yourself. Any click or key stops the demo.
+- The line at the bottom of the screen gives one step at a time and changes when you finish it.
+- At the last step, the report on the desk gently brightens so it is easier to find.
+- REC and REPLAY are switched off during calibration, because pressing them there made the evidence disappear. They work as before afterwards.
+- A very quiet room tone plays during calibration, so you can tell that the sound works. M mutes it.
+- `playtest.log` also notes when the demo ended, when you first opened the report and when you passed calibration. It still stays on your computer.
+
+The cases and their solutions are unchanged. Your saved progress from 1.25 still works.
 ## Screenshots
 
 ![The OFF-SPEC title screen](title.png)
@@ -71,8 +83,20 @@ OFF-SPEC is made with the help of AI tools. The character model was generated wi
 
 Nocna zmiana w dziale reklamacji, rok 1983. Sprawdzasz paczki, nagrania i zdjęcia, a potem podpisujesz raport. Ta wersja testowa zawiera trzy pierwsze sprawy, od 004 do 006, po polsku i po angielsku.
 
-**[Pobierz na Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/releases/download/v1.25/OFF-SPEC-1.25-playtest.zip)**
+**[Pobierz na Windows (ZIP, 46 MB)](https://github.com/hellokrisolak-lang/off-spec-playtest/raw/v1.26/OFF-SPEC-1.26-playtest.zip)**
 
+### Co nowego w 1.26
+
+Pierwszy tester z zewnątrz utknął na początkowej kalibracji, więc ta aktualizacja lepiej ją tłumaczy.
+
+- Stanowisko raz samo pokazuje kalibrację, zanim zrobisz ją samodzielnie. Pokaz przerywa każde kliknięcie lub klawisz.
+- Pasek na dole ekranu podaje jeden krok naraz i zmienia się po jego wykonaniu.
+- Przy ostatnim kroku raport na biurku delikatnie się rozjaśnia, żeby łatwiej było go znaleźć.
+- REC i PRÓBA są wyłączone podczas kalibracji, bo ich naciśnięcie sprawiało, że dowód znikał. Potem działają jak dotąd.
+- Podczas kalibracji słychać bardzo cichy szum pokoju, więc wiadomo, że dźwięk działa. M go wycisza.
+- `playtest.log` zapisuje też koniec pokazu, pierwsze otwarcie raportu i zaliczenie kalibracji. Nadal zostaje na twoim komputerze.
+
+Sprawy i ich rozwiązania się nie zmieniły. Zapis z wersji 1.25 nadal działa.
 ### Jak uruchomić
 
 1. Pobierz ZIP i rozpakuj go w całości.
@@ -120,4 +144,4 @@ OFF-SPEC powstaje z pomocą narzędzi AI. Model postaci wygenerował Tripo. Code
 ---
 
 SHA-256 of the ZIP / suma kontrolna ZIP-a:
-`42048213909fc3dc87ea7ee9dda5bf7021ec700e8dcb3e2c2a418840ebe6fe66`
+`3b7741ce5fe05b382aedec158a4e4709ee484a93cd684da529717815572f09f8`
